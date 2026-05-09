@@ -1,0 +1,2520 @@
+{
+  "source": "lolalytics",
+  "sourceUrl": "https://lolalytics.com/lol/bard/build/?lane=support&tier=emerald_plus",
+  "fetchedAt": "2026-05-09T01:02:08.773Z",
+  "championSlug": "bard",
+  "lane": "support",
+  "rank": "emerald_plus",
+  "tabs": {
+    "common_synergy": [
+      {
+        "teammateLane": "top",
+        "rows": [
+          {
+            "teammateSlug": "garen",
+            "teammateName": "Garen",
+            "teammateLane": "top",
+            "winRate": 52.22,
+            "delta1": 0.47,
+            "delta2": -0.4,
+            "pickRate": 3.61,
+            "games": 4527
+          },
+          {
+            "teammateSlug": "darius",
+            "teammateName": "Darius",
+            "teammateLane": "top",
+            "winRate": 50.84,
+            "delta1": 0.22,
+            "delta2": 0.46,
+            "pickRate": 3.19,
+            "games": 4003
+          },
+          {
+            "teammateSlug": "malphite",
+            "teammateName": "Malphite",
+            "teammateLane": "top",
+            "winRate": 52.58,
+            "delta1": 0.89,
+            "delta2": 0.07,
+            "pickRate": 3.15,
+            "games": 3952
+          },
+          {
+            "teammateSlug": "aatrox",
+            "teammateName": "Aatrox",
+            "teammateLane": "top",
+            "winRate": 50.07,
+            "delta1": -0.67,
+            "delta2": -0.54,
+            "pickRate": 2.95,
+            "games": 3699
+          },
+          {
+            "teammateSlug": "renekton",
+            "teammateName": "Renekton",
+            "teammateLane": "top",
+            "winRate": 51.31,
+            "delta1": 0.66,
+            "delta2": 0.87,
+            "pickRate": 2.83,
+            "games": 3551
+          },
+          {
+            "teammateSlug": "jax",
+            "teammateName": "Jax",
+            "teammateLane": "top",
+            "winRate": 50.88,
+            "delta1": 0.01,
+            "delta2": 0.01,
+            "pickRate": 2.77,
+            "games": 3471
+          },
+          {
+            "teammateSlug": "yone",
+            "teammateName": "Yone",
+            "teammateLane": "top",
+            "winRate": 51.25,
+            "delta1": 0.27,
+            "delta2": 0.16,
+            "pickRate": 2.7,
+            "games": 3391
+          },
+          {
+            "teammateSlug": "jayce",
+            "teammateName": "Jayce",
+            "teammateLane": "top",
+            "winRate": 51.97,
+            "delta1": 1.77,
+            "delta2": 2.43,
+            "pickRate": 2.69,
+            "games": 3373
+          },
+          {
+            "teammateSlug": "gangplank",
+            "teammateName": "Gangplank",
+            "teammateLane": "top",
+            "winRate": 53.67,
+            "delta1": 2.24,
+            "delta2": 1.67,
+            "pickRate": 2.51,
+            "games": 3149
+          },
+          {
+            "teammateSlug": "mordekaiser",
+            "teammateName": "Mordekaiser",
+            "teammateLane": "top",
+            "winRate": 51.99,
+            "delta1": 0.68,
+            "delta2": 0.23,
+            "pickRate": 2.48,
+            "games": 3110
+          },
+          {
+            "teammateSlug": "sion",
+            "teammateName": "Sion",
+            "teammateLane": "top",
+            "winRate": 51.09,
+            "delta1": 0.12,
+            "delta2": 0.01,
+            "pickRate": 2.45,
+            "games": 3075
+          },
+          {
+            "teammateSlug": "teemo",
+            "teammateName": "Teemo",
+            "teammateLane": "top",
+            "winRate": 51.96,
+            "delta1": 0.23,
+            "delta2": -0.63,
+            "pickRate": 2.36,
+            "games": 2958
+          }
+        ]
+      },
+      {
+        "teammateLane": "jungle",
+        "rows": [
+          {
+            "teammateSlug": "leesin",
+            "teammateName": "Lee Sin",
+            "teammateLane": "jungle",
+            "winRate": 52.31,
+            "delta1": 1.3,
+            "delta2": 1.15,
+            "pickRate": 7.02,
+            "games": 8809
+          },
+          {
+            "teammateSlug": "graves",
+            "teammateName": "Graves",
+            "teammateLane": "jungle",
+            "winRate": 52.07,
+            "delta1": 1.14,
+            "delta2": 1.07,
+            "pickRate": 5.64,
+            "games": 7068
+          },
+          {
+            "teammateSlug": "viego",
+            "teammateName": "Viego",
+            "teammateLane": "jungle",
+            "winRate": 50.05,
+            "delta1": -0.71,
+            "delta2": -0.6,
+            "pickRate": 4.57,
+            "games": 5734
+          },
+          {
+            "teammateSlug": "xinzhao",
+            "teammateName": "Xin Zhao",
+            "teammateLane": "jungle",
+            "winRate": 52.78,
+            "delta1": 1.74,
+            "delta2": 1.57,
+            "pickRate": 4.45,
+            "games": 5582
+          },
+          {
+            "teammateSlug": "jarvaniv",
+            "teammateName": "Jarvan IV",
+            "teammateLane": "jungle",
+            "winRate": 50.44,
+            "delta1": -0.37,
+            "delta2": -0.3,
+            "pickRate": 4.02,
+            "games": 5042
+          },
+          {
+            "teammateSlug": "naafiri",
+            "teammateName": "Naafiri",
+            "teammateLane": "jungle",
+            "winRate": 51.79,
+            "delta1": 0.56,
+            "delta2": 0.19,
+            "pickRate": 3.91,
+            "games": 4904
+          },
+          {
+            "teammateSlug": "nocturne",
+            "teammateName": "Nocturne",
+            "teammateLane": "jungle",
+            "winRate": 51.58,
+            "delta1": -0.2,
+            "delta2": -1.11,
+            "pickRate": 3.54,
+            "games": 4434
+          },
+          {
+            "teammateSlug": "kayn",
+            "teammateName": "Kayn",
+            "teammateLane": "jungle",
+            "winRate": 52.75,
+            "delta1": 1.17,
+            "delta2": 0.46,
+            "pickRate": 3.14,
+            "games": 3941
+          },
+          {
+            "teammateSlug": "khazix",
+            "teammateName": "Kha'Zix",
+            "teammateLane": "jungle",
+            "winRate": 51.49,
+            "delta1": 0.8,
+            "delta2": 0.97,
+            "pickRate": 2.87,
+            "games": 3597
+          },
+          {
+            "teammateSlug": "talon",
+            "teammateName": "Talon",
+            "teammateLane": "jungle",
+            "winRate": 51.97,
+            "delta1": 0.91,
+            "delta2": 0.73,
+            "pickRate": 2.86,
+            "games": 3583
+          },
+          {
+            "teammateSlug": "masteryi",
+            "teammateName": "Master Yi",
+            "teammateLane": "jungle",
+            "winRate": 52.3,
+            "delta1": 0.94,
+            "delta2": 0.45,
+            "pickRate": 2.81,
+            "games": 3524
+          },
+          {
+            "teammateSlug": "shyvana",
+            "teammateName": "Shyvana",
+            "teammateLane": "jungle",
+            "winRate": 53.03,
+            "delta1": 0.77,
+            "delta2": -0.62,
+            "pickRate": 2.78,
+            "games": 3481
+          }
+        ]
+      },
+      {
+        "teammateLane": "mid",
+        "rows": [
+          {
+            "teammateSlug": "ahri",
+            "teammateName": "Ahri",
+            "teammateLane": "mid",
+            "winRate": 52.24,
+            "delta1": 0.77,
+            "delta2": 0.17,
+            "pickRate": 5.45,
+            "games": 6842
+          },
+          {
+            "teammateSlug": "viktor",
+            "teammateName": "Viktor",
+            "teammateLane": "mid",
+            "winRate": 51.87,
+            "delta1": 0.68,
+            "delta2": 0.36,
+            "pickRate": 4.74,
+            "games": 5946
+          },
+          {
+            "teammateSlug": "zed",
+            "teammateName": "Zed",
+            "teammateLane": "mid",
+            "winRate": 52.54,
+            "delta1": 0.58,
+            "delta2": -0.5,
+            "pickRate": 4.54,
+            "games": 5695
+          },
+          {
+            "teammateSlug": "katarina",
+            "teammateName": "Katarina",
+            "teammateLane": "mid",
+            "winRate": 52.74,
+            "delta1": 1.57,
+            "delta2": 1.26,
+            "pickRate": 3.47,
+            "games": 4350
+          },
+          {
+            "teammateSlug": "malzahar",
+            "teammateName": "Malzahar",
+            "teammateLane": "mid",
+            "winRate": 51.26,
+            "delta1": 0.1,
+            "delta2": -0.19,
+            "pickRate": 3.42,
+            "games": 4294
+          },
+          {
+            "teammateSlug": "akali",
+            "teammateName": "Akali",
+            "teammateLane": "mid",
+            "winRate": 50.73,
+            "delta1": -0.14,
+            "delta2": -0.14,
+            "pickRate": 3.4,
+            "games": 4262
+          },
+          {
+            "teammateSlug": "sylas",
+            "teammateName": "Sylas",
+            "teammateLane": "mid",
+            "winRate": 52.33,
+            "delta1": 1.63,
+            "delta2": 1.8,
+            "pickRate": 3.32,
+            "games": 4168
+          },
+          {
+            "teammateSlug": "yasuo",
+            "teammateName": "Yasuo",
+            "teammateLane": "mid",
+            "winRate": 49.34,
+            "delta1": -1.05,
+            "delta2": -0.58,
+            "pickRate": 3.22,
+            "games": 4041
+          },
+          {
+            "teammateSlug": "xerath",
+            "teammateName": "Xerath",
+            "teammateLane": "mid",
+            "winRate": 52.58,
+            "delta1": 0.46,
+            "delta2": -0.78,
+            "pickRate": 2.89,
+            "games": 3619
+          },
+          {
+            "teammateSlug": "yone",
+            "teammateName": "Yone",
+            "teammateLane": "mid",
+            "winRate": 50.33,
+            "delta1": -0.31,
+            "delta2": -0.08,
+            "pickRate": 2.54,
+            "games": 3183
+          },
+          {
+            "teammateSlug": "twistedfate",
+            "teammateName": "Twisted Fate",
+            "teammateLane": "mid",
+            "winRate": 51.3,
+            "delta1": 0,
+            "delta2": -0.42,
+            "pickRate": 2.37,
+            "games": 2967
+          },
+          {
+            "teammateSlug": "lissandra",
+            "teammateName": "Lissandra",
+            "teammateLane": "mid",
+            "winRate": 51.15,
+            "delta1": -0.31,
+            "delta2": -0.89,
+            "pickRate": 2.36,
+            "games": 2958
+          }
+        ]
+      },
+      {
+        "teammateLane": "bottom",
+        "rows": [
+          {
+            "teammateSlug": "ezreal",
+            "teammateName": "Ezreal",
+            "teammateLane": "bottom",
+            "winRate": 50.37,
+            "delta1": 0.63,
+            "delta2": 1.77,
+            "pickRate": 14.63,
+            "games": 18352
+          },
+          {
+            "teammateSlug": "jhin",
+            "teammateName": "Jhin",
+            "teammateLane": "bottom",
+            "winRate": 51.44,
+            "delta1": 0.69,
+            "delta2": 0.82,
+            "pickRate": 11.34,
+            "games": 14218
+          },
+          {
+            "teammateSlug": "caitlyn",
+            "teammateName": "Caitlyn",
+            "teammateLane": "bottom",
+            "winRate": 50.54,
+            "delta1": -0.12,
+            "delta2": 0.1,
+            "pickRate": 10.37,
+            "games": 13001
+          },
+          {
+            "teammateSlug": "smolder",
+            "teammateName": "Smolder",
+            "teammateLane": "bottom",
+            "winRate": 53.46,
+            "delta1": 0.59,
+            "delta2": -1.39,
+            "pickRate": 9.37,
+            "games": 11749
+          },
+          {
+            "teammateSlug": "kaisa",
+            "teammateName": "Kai'Sa",
+            "teammateLane": "bottom",
+            "winRate": 49.51,
+            "delta1": -0.35,
+            "delta2": 0.66,
+            "pickRate": 6.43,
+            "games": 8063
+          },
+          {
+            "teammateSlug": "ashe",
+            "teammateName": "Ashe",
+            "teammateLane": "bottom",
+            "winRate": 52.27,
+            "delta1": 0.15,
+            "delta2": -1.1,
+            "pickRate": 5.68,
+            "games": 7127
+          },
+          {
+            "teammateSlug": "jinx",
+            "teammateName": "Jinx",
+            "teammateLane": "bottom",
+            "winRate": 51.03,
+            "delta1": -0.72,
+            "delta2": -1.6,
+            "pickRate": 3.9,
+            "games": 4893
+          },
+          {
+            "teammateSlug": "missfortune",
+            "teammateName": "Miss Fortune",
+            "teammateLane": "bottom",
+            "winRate": 51.24,
+            "delta1": -0.01,
+            "delta2": -0.4,
+            "pickRate": 2.86,
+            "games": 3585
+          },
+          {
+            "teammateSlug": "vayne",
+            "teammateName": "Vayne",
+            "teammateLane": "bottom",
+            "winRate": 49.23,
+            "delta1": -1.66,
+            "delta2": -1.68,
+            "pickRate": 2.84,
+            "games": 3567
+          },
+          {
+            "teammateSlug": "sivir",
+            "teammateName": "Sivir",
+            "teammateLane": "bottom",
+            "winRate": 49.25,
+            "delta1": -1.52,
+            "delta2": -1.42,
+            "pickRate": 2.55,
+            "games": 3198
+          },
+          {
+            "teammateSlug": "yunara",
+            "teammateName": "Yunara",
+            "teammateLane": "bottom",
+            "winRate": 50.07,
+            "delta1": 0.21,
+            "delta2": 1.23,
+            "pickRate": 2.42,
+            "games": 3034
+          },
+          {
+            "teammateSlug": "lucian",
+            "teammateName": "Lucian",
+            "teammateLane": "bottom",
+            "winRate": 50.26,
+            "delta1": -0.66,
+            "delta2": -0.71,
+            "pickRate": 2.26,
+            "games": 2837
+          }
+        ]
+      }
+    ],
+    "good_synergy": [
+      {
+        "teammateLane": "top",
+        "rows": [
+          {
+            "teammateSlug": "poppy",
+            "teammateName": "Poppy",
+            "teammateLane": "top",
+            "winRate": 54.38,
+            "delta1": 2.99,
+            "delta2": 2.47,
+            "pickRate": 0.62,
+            "games": 776
+          },
+          {
+            "teammateSlug": "olaf",
+            "teammateName": "Olaf",
+            "teammateLane": "top",
+            "winRate": 53.99,
+            "delta1": 1.77,
+            "delta2": 0.43,
+            "pickRate": 1.36,
+            "games": 1706
+          },
+          {
+            "teammateSlug": "kled",
+            "teammateName": "Kled",
+            "teammateLane": "top",
+            "winRate": 53.78,
+            "delta1": 2.13,
+            "delta2": 1.34,
+            "pickRate": 0.8,
+            "games": 1006
+          },
+          {
+            "teammateSlug": "gangplank",
+            "teammateName": "Gangplank",
+            "teammateLane": "top",
+            "winRate": 53.67,
+            "delta1": 2.24,
+            "delta2": 1.67,
+            "pickRate": 2.51,
+            "games": 3149
+          },
+          {
+            "teammateSlug": "sylas",
+            "teammateName": "Sylas",
+            "teammateLane": "top",
+            "winRate": 53.63,
+            "delta1": 2.58,
+            "delta2": 2.4,
+            "pickRate": 0.55,
+            "games": 688
+          },
+          {
+            "teammateSlug": "quinn",
+            "teammateName": "Quinn",
+            "teammateLane": "top",
+            "winRate": 53.5,
+            "delta1": 2.42,
+            "delta2": 2.21,
+            "pickRate": 0.5,
+            "games": 628
+          },
+          {
+            "teammateSlug": "kayle",
+            "teammateName": "Kayle",
+            "teammateLane": "top",
+            "winRate": 53.41,
+            "delta1": 1.21,
+            "delta2": -0.11,
+            "pickRate": 1.43,
+            "games": 1790
+          },
+          {
+            "teammateSlug": "camille",
+            "teammateName": "Camille",
+            "teammateLane": "top",
+            "winRate": 53.26,
+            "delta1": 2.13,
+            "delta2": 1.87,
+            "pickRate": 1.57,
+            "games": 1964
+          },
+          {
+            "teammateSlug": "riven",
+            "teammateName": "Riven",
+            "teammateLane": "top",
+            "winRate": 53.05,
+            "delta1": 1.81,
+            "delta2": 1.44,
+            "pickRate": 1.75,
+            "games": 2200
+          },
+          {
+            "teammateSlug": "warwick",
+            "teammateName": "Warwick",
+            "teammateLane": "top",
+            "winRate": 53.01,
+            "delta1": 0.98,
+            "delta2": -0.18,
+            "pickRate": 0.68,
+            "games": 847
+          },
+          {
+            "teammateSlug": "heimerdinger",
+            "teammateName": "Heimerdinger",
+            "teammateLane": "top",
+            "winRate": 52.64,
+            "delta1": 1.52,
+            "delta2": 1.26,
+            "pickRate": 0.5,
+            "games": 625
+          },
+          {
+            "teammateSlug": "malphite",
+            "teammateName": "Malphite",
+            "teammateLane": "top",
+            "winRate": 52.58,
+            "delta1": 0.89,
+            "delta2": 0.07,
+            "pickRate": 3.15,
+            "games": 3952
+          }
+        ]
+      },
+      {
+        "teammateLane": "jungle",
+        "rows": [
+          {
+            "teammateSlug": "reksai",
+            "teammateName": "Rek'Sai",
+            "teammateLane": "jungle",
+            "winRate": 54.21,
+            "delta1": 2.1,
+            "delta2": 0.87,
+            "pickRate": 1.34,
+            "games": 1675
+          },
+          {
+            "teammateSlug": "belveth",
+            "teammateName": "Bel'Veth",
+            "teammateLane": "jungle",
+            "winRate": 53.28,
+            "delta1": 1.35,
+            "delta2": 0.28,
+            "pickRate": 0.96,
+            "games": 1205
+          },
+          {
+            "teammateSlug": "karthus",
+            "teammateName": "Karthus",
+            "teammateLane": "jungle",
+            "winRate": 53.23,
+            "delta1": 2.54,
+            "delta2": 2.71,
+            "pickRate": 0.85,
+            "games": 1067
+          },
+          {
+            "teammateSlug": "shyvana",
+            "teammateName": "Shyvana",
+            "teammateLane": "jungle",
+            "winRate": 53.03,
+            "delta1": 0.77,
+            "delta2": -0.62,
+            "pickRate": 2.78,
+            "games": 3481
+          },
+          {
+            "teammateSlug": "zyra",
+            "teammateName": "Zyra",
+            "teammateLane": "jungle",
+            "winRate": 53,
+            "delta1": 1.62,
+            "delta2": 1.1,
+            "pickRate": 0.6,
+            "games": 751
+          },
+          {
+            "teammateSlug": "xinzhao",
+            "teammateName": "Xin Zhao",
+            "teammateLane": "jungle",
+            "winRate": 52.78,
+            "delta1": 1.74,
+            "delta2": 1.57,
+            "pickRate": 4.45,
+            "games": 5582
+          },
+          {
+            "teammateSlug": "kayn",
+            "teammateName": "Kayn",
+            "teammateLane": "jungle",
+            "winRate": 52.75,
+            "delta1": 1.17,
+            "delta2": 0.46,
+            "pickRate": 3.14,
+            "games": 3941
+          },
+          {
+            "teammateSlug": "drmundo",
+            "teammateName": "Dr. Mundo",
+            "teammateLane": "jungle",
+            "winRate": 52.57,
+            "delta1": 2.67,
+            "delta2": 3.63,
+            "pickRate": 0.57,
+            "games": 719
+          },
+          {
+            "teammateSlug": "evelynn",
+            "teammateName": "Evelynn",
+            "teammateLane": "jungle",
+            "winRate": 52.52,
+            "delta1": 1.19,
+            "delta2": 0.73,
+            "pickRate": 1.19,
+            "games": 1487
+          },
+          {
+            "teammateSlug": "pantheon",
+            "teammateName": "Pantheon",
+            "teammateLane": "jungle",
+            "winRate": 52.44,
+            "delta1": 1.88,
+            "delta2": 2.18,
+            "pickRate": 0.95,
+            "games": 1188
+          },
+          {
+            "teammateSlug": "leesin",
+            "teammateName": "Lee Sin",
+            "teammateLane": "jungle",
+            "winRate": 52.31,
+            "delta1": 1.3,
+            "delta2": 1.15,
+            "pickRate": 7.02,
+            "games": 8809
+          },
+          {
+            "teammateSlug": "masteryi",
+            "teammateName": "Master Yi",
+            "teammateLane": "jungle",
+            "winRate": 52.3,
+            "delta1": 0.94,
+            "delta2": 0.45,
+            "pickRate": 2.81,
+            "games": 3524
+          }
+        ]
+      },
+      {
+        "teammateLane": "mid",
+        "rows": [
+          {
+            "teammateSlug": "naafiri",
+            "teammateName": "Naafiri",
+            "teammateLane": "mid",
+            "winRate": 55.4,
+            "delta1": 2.74,
+            "delta2": 0.95,
+            "pickRate": 1.51,
+            "games": 1888
+          },
+          {
+            "teammateSlug": "vex",
+            "teammateName": "Vex",
+            "teammateLane": "mid",
+            "winRate": 54.9,
+            "delta1": 3.07,
+            "delta2": 2.1,
+            "pickRate": 1.32,
+            "games": 1652
+          },
+          {
+            "teammateSlug": "vladimir",
+            "teammateName": "Vladimir",
+            "teammateLane": "mid",
+            "winRate": 53.7,
+            "delta1": 1.67,
+            "delta2": 0.52,
+            "pickRate": 2.21,
+            "games": 2773
+          },
+          {
+            "teammateSlug": "qiyana",
+            "teammateName": "Qiyana",
+            "teammateLane": "mid",
+            "winRate": 53.58,
+            "delta1": 2.22,
+            "delta2": 1.74,
+            "pickRate": 1.38,
+            "games": 1732
+          },
+          {
+            "teammateSlug": "talon",
+            "teammateName": "Talon",
+            "teammateLane": "mid",
+            "winRate": 53.26,
+            "delta1": 2.09,
+            "delta2": 1.79,
+            "pickRate": 1.39,
+            "games": 1746
+          },
+          {
+            "teammateSlug": "ekko",
+            "teammateName": "Ekko",
+            "teammateLane": "mid",
+            "winRate": 52.82,
+            "delta1": 1.5,
+            "delta2": 1.04,
+            "pickRate": 1.41,
+            "games": 1774
+          },
+          {
+            "teammateSlug": "katarina",
+            "teammateName": "Katarina",
+            "teammateLane": "mid",
+            "winRate": 52.74,
+            "delta1": 1.57,
+            "delta2": 1.26,
+            "pickRate": 3.47,
+            "games": 4350
+          },
+          {
+            "teammateSlug": "xerath",
+            "teammateName": "Xerath",
+            "teammateLane": "mid",
+            "winRate": 52.58,
+            "delta1": 0.46,
+            "delta2": -0.78,
+            "pickRate": 2.89,
+            "games": 3619
+          },
+          {
+            "teammateSlug": "zed",
+            "teammateName": "Zed",
+            "teammateLane": "mid",
+            "winRate": 52.54,
+            "delta1": 0.58,
+            "delta2": -0.5,
+            "pickRate": 4.54,
+            "games": 5695
+          },
+          {
+            "teammateSlug": "sylas",
+            "teammateName": "Sylas",
+            "teammateLane": "mid",
+            "winRate": 52.33,
+            "delta1": 1.63,
+            "delta2": 1.8,
+            "pickRate": 3.32,
+            "games": 4168
+          },
+          {
+            "teammateSlug": "fizz",
+            "teammateName": "Fizz",
+            "teammateLane": "mid",
+            "winRate": 52.33,
+            "delta1": 0.67,
+            "delta2": -0.12,
+            "pickRate": 2.11,
+            "games": 2641
+          },
+          {
+            "teammateSlug": "ahri",
+            "teammateName": "Ahri",
+            "teammateLane": "mid",
+            "winRate": 52.24,
+            "delta1": 0.77,
+            "delta2": 0.17,
+            "pickRate": 5.45,
+            "games": 6842
+          }
+        ]
+      },
+      {
+        "teammateLane": "bottom",
+        "rows": [
+          {
+            "teammateSlug": "karthus",
+            "teammateName": "Karthus",
+            "teammateLane": "bottom",
+            "winRate": 56.43,
+            "delta1": 3.5,
+            "delta2": 1.44,
+            "pickRate": 0.5,
+            "games": 622
+          },
+          {
+            "teammateSlug": "veigar",
+            "teammateName": "Veigar",
+            "teammateLane": "bottom",
+            "winRate": 55.74,
+            "delta1": 3.42,
+            "delta2": 1.97,
+            "pickRate": 0.52,
+            "games": 653
+          },
+          {
+            "teammateSlug": "ziggs",
+            "teammateName": "Ziggs",
+            "teammateLane": "bottom",
+            "winRate": 55.47,
+            "delta1": 3.2,
+            "delta2": 1.81,
+            "pickRate": 1.24,
+            "games": 1554
+          },
+          {
+            "teammateSlug": "swain",
+            "teammateName": "Swain",
+            "teammateLane": "bottom",
+            "winRate": 55.39,
+            "delta1": 3.15,
+            "delta2": 1.79,
+            "pickRate": 0.66,
+            "games": 825
+          },
+          {
+            "teammateSlug": "smolder",
+            "teammateName": "Smolder",
+            "teammateLane": "bottom",
+            "winRate": 53.46,
+            "delta1": 0.59,
+            "delta2": -1.39,
+            "pickRate": 9.37,
+            "games": 11749
+          },
+          {
+            "teammateSlug": "senna",
+            "teammateName": "Senna",
+            "teammateLane": "bottom",
+            "winRate": 52.4,
+            "delta1": 1.17,
+            "delta2": 0.81,
+            "pickRate": 1.83,
+            "games": 2292
+          },
+          {
+            "teammateSlug": "ashe",
+            "teammateName": "Ashe",
+            "teammateLane": "bottom",
+            "winRate": 52.27,
+            "delta1": 0.15,
+            "delta2": -1.1,
+            "pickRate": 5.68,
+            "games": 7127
+          },
+          {
+            "teammateSlug": "brand",
+            "teammateName": "Brand",
+            "teammateLane": "bottom",
+            "winRate": 51.73,
+            "delta1": -1.11,
+            "delta2": -3.07,
+            "pickRate": 1.36,
+            "games": 1707
+          },
+          {
+            "teammateSlug": "xayah",
+            "teammateName": "Xayah",
+            "teammateLane": "bottom",
+            "winRate": 51.61,
+            "delta1": 0.21,
+            "delta2": -0.32,
+            "pickRate": 1.49,
+            "games": 1868
+          },
+          {
+            "teammateSlug": "jhin",
+            "teammateName": "Jhin",
+            "teammateLane": "bottom",
+            "winRate": 51.44,
+            "delta1": 0.69,
+            "delta2": 0.82,
+            "pickRate": 11.34,
+            "games": 14218
+          },
+          {
+            "teammateSlug": "missfortune",
+            "teammateName": "Miss Fortune",
+            "teammateLane": "bottom",
+            "winRate": 51.24,
+            "delta1": -0.01,
+            "delta2": -0.4,
+            "pickRate": 2.86,
+            "games": 3585
+          },
+          {
+            "teammateSlug": "jinx",
+            "teammateName": "Jinx",
+            "teammateLane": "bottom",
+            "winRate": 51.03,
+            "delta1": -0.72,
+            "delta2": -1.6,
+            "pickRate": 3.9,
+            "games": 4893
+          }
+        ]
+      }
+    ],
+    "bad_synergy": [
+      {
+        "teammateLane": "top",
+        "rows": [
+          {
+            "teammateSlug": "kennen",
+            "teammateName": "Kennen",
+            "teammateLane": "top",
+            "winRate": 47.21,
+            "delta1": -2.97,
+            "delta2": -2.27,
+            "pickRate": 1.17,
+            "games": 1470
+          },
+          {
+            "teammateSlug": "xinzhao",
+            "teammateName": "Xin Zhao",
+            "teammateLane": "top",
+            "winRate": 47.65,
+            "delta1": -2.71,
+            "delta2": -2.2,
+            "pickRate": 0.97,
+            "games": 1211
+          },
+          {
+            "teammateSlug": "ksante",
+            "teammateName": "K'Sante",
+            "teammateLane": "top",
+            "winRate": 48.08,
+            "delta1": -1.81,
+            "delta2": -0.83,
+            "pickRate": 2.14,
+            "games": 2687
+          },
+          {
+            "teammateSlug": "ambessa",
+            "teammateName": "Ambessa",
+            "teammateLane": "top",
+            "winRate": 48.73,
+            "delta1": -0.5,
+            "delta2": 1.14,
+            "pickRate": 1.63,
+            "games": 2046
+          },
+          {
+            "teammateSlug": "nasus",
+            "teammateName": "Nasus",
+            "teammateLane": "top",
+            "winRate": 49.15,
+            "delta1": -1.65,
+            "delta2": -1.57,
+            "pickRate": 1.27,
+            "games": 1591
+          },
+          {
+            "teammateSlug": "tahmkench",
+            "teammateName": "Tahm Kench",
+            "teammateLane": "top",
+            "winRate": 49.18,
+            "delta1": -1.67,
+            "delta2": -1.64,
+            "pickRate": 0.92,
+            "games": 1159
+          },
+          {
+            "teammateSlug": "rumble",
+            "teammateName": "Rumble",
+            "teammateLane": "top",
+            "winRate": 49.64,
+            "delta1": -0.83,
+            "delta2": -0.43,
+            "pickRate": 1.57,
+            "games": 1964
+          },
+          {
+            "teammateSlug": "gnar",
+            "teammateName": "Gnar",
+            "teammateLane": "top",
+            "winRate": 49.85,
+            "delta1": -0.54,
+            "delta2": -0.05,
+            "pickRate": 2.08,
+            "games": 2604
+          },
+          {
+            "teammateSlug": "yasuo",
+            "teammateName": "Yasuo",
+            "teammateLane": "top",
+            "winRate": 49.94,
+            "delta1": -0.56,
+            "delta2": -0.18,
+            "pickRate": 1.32,
+            "games": 1660
+          },
+          {
+            "teammateSlug": "aatrox",
+            "teammateName": "Aatrox",
+            "teammateLane": "top",
+            "winRate": 50.07,
+            "delta1": -0.67,
+            "delta2": -0.54,
+            "pickRate": 2.95,
+            "games": 3699
+          },
+          {
+            "teammateSlug": "gwen",
+            "teammateName": "Gwen",
+            "teammateLane": "top",
+            "winRate": 50.14,
+            "delta1": -1.19,
+            "delta2": -1.65,
+            "pickRate": 1.18,
+            "games": 1476
+          },
+          {
+            "teammateSlug": "akali",
+            "teammateName": "Akali",
+            "teammateLane": "top",
+            "winRate": 50.31,
+            "delta1": -0.6,
+            "delta2": -0.65,
+            "pickRate": 1.54,
+            "games": 1930
+          }
+        ]
+      },
+      {
+        "teammateLane": "jungle",
+        "rows": [
+          {
+            "teammateSlug": "brand",
+            "teammateName": "Brand",
+            "teammateLane": "jungle",
+            "winRate": 47.55,
+            "delta1": -3.14,
+            "delta2": -2.96,
+            "pickRate": 0.62,
+            "games": 774
+          },
+          {
+            "teammateSlug": "jayce",
+            "teammateName": "Jayce",
+            "teammateLane": "jungle",
+            "winRate": 47.99,
+            "delta1": -2.28,
+            "delta2": -1.68,
+            "pickRate": 0.75,
+            "games": 944
+          },
+          {
+            "teammateSlug": "hecarim",
+            "teammateName": "Hecarim",
+            "teammateLane": "jungle",
+            "winRate": 48.31,
+            "delta1": -1.89,
+            "delta2": -1.21,
+            "pickRate": 1.86,
+            "games": 2333
+          },
+          {
+            "teammateSlug": "kindred",
+            "teammateName": "Kindred",
+            "teammateLane": "jungle",
+            "winRate": 48.55,
+            "delta1": -2.45,
+            "delta2": -2.58,
+            "pickRate": 1.29,
+            "games": 1617
+          },
+          {
+            "teammateSlug": "ivern",
+            "teammateName": "Ivern",
+            "teammateLane": "jungle",
+            "winRate": 48.61,
+            "delta1": -3.07,
+            "delta2": -3.87,
+            "pickRate": 0.6,
+            "games": 757
+          },
+          {
+            "teammateSlug": "ambessa",
+            "teammateName": "Ambessa",
+            "teammateLane": "jungle",
+            "winRate": 48.67,
+            "delta1": -0.68,
+            "delta2": 0.84,
+            "pickRate": 1.94,
+            "games": 2437
+          },
+          {
+            "teammateSlug": "skarner",
+            "teammateName": "Skarner",
+            "teammateLane": "jungle",
+            "winRate": 48.75,
+            "delta1": -2.07,
+            "delta2": -2.01,
+            "pickRate": 0.51,
+            "games": 638
+          },
+          {
+            "teammateSlug": "lillia",
+            "teammateName": "Lillia",
+            "teammateLane": "jungle",
+            "winRate": 49.73,
+            "delta1": -1.91,
+            "delta2": -2.67,
+            "pickRate": 1.77,
+            "games": 2224
+          },
+          {
+            "teammateSlug": "amumu",
+            "teammateName": "Amumu",
+            "teammateLane": "jungle",
+            "winRate": 49.81,
+            "delta1": -1.33,
+            "delta2": -1.61,
+            "pickRate": 0.84,
+            "games": 1052
+          },
+          {
+            "teammateSlug": "volibear",
+            "teammateName": "Volibear",
+            "teammateLane": "jungle",
+            "winRate": 49.85,
+            "delta1": -0.84,
+            "delta2": -0.67,
+            "pickRate": 0.78,
+            "games": 981
+          },
+          {
+            "teammateSlug": "fiddlesticks",
+            "teammateName": "Fiddlesticks",
+            "teammateLane": "jungle",
+            "winRate": 49.9,
+            "delta1": -1.88,
+            "delta2": -2.79,
+            "pickRate": 1.14,
+            "games": 1431
+          },
+          {
+            "teammateSlug": "viego",
+            "teammateName": "Viego",
+            "teammateLane": "jungle",
+            "winRate": 50.05,
+            "delta1": -0.71,
+            "delta2": -0.6,
+            "pickRate": 4.57,
+            "games": 5734
+          }
+        ]
+      },
+      {
+        "teammateLane": "mid",
+        "rows": [
+          {
+            "teammateSlug": "ezreal",
+            "teammateName": "Ezreal",
+            "teammateLane": "mid",
+            "winRate": 39.63,
+            "delta1": -5.98,
+            "delta2": -0.67,
+            "pickRate": 0.65,
+            "games": 820
+          },
+          {
+            "teammateSlug": "mel",
+            "teammateName": "Mel",
+            "teammateLane": "mid",
+            "winRate": 45.08,
+            "delta1": -3.51,
+            "delta2": -1.21,
+            "pickRate": 1.62,
+            "games": 2034
+          },
+          {
+            "teammateSlug": "azir",
+            "teammateName": "Azir",
+            "teammateLane": "mid",
+            "winRate": 47.35,
+            "delta1": -1.71,
+            "delta2": 0.1,
+            "pickRate": 1.1,
+            "games": 1379
+          },
+          {
+            "teammateSlug": "smolder",
+            "teammateName": "Smolder",
+            "teammateLane": "mid",
+            "winRate": 48.17,
+            "delta1": -1.45,
+            "delta2": -0.19,
+            "pickRate": 0.59,
+            "games": 739
+          },
+          {
+            "teammateSlug": "brand",
+            "teammateName": "Brand",
+            "teammateLane": "mid",
+            "winRate": 48.96,
+            "delta1": -2.48,
+            "delta2": -3.05,
+            "pickRate": 1.07,
+            "games": 1340
+          },
+          {
+            "teammateSlug": "yasuo",
+            "teammateName": "Yasuo",
+            "teammateLane": "mid",
+            "winRate": 49.34,
+            "delta1": -1.05,
+            "delta2": -0.58,
+            "pickRate": 3.22,
+            "games": 4041
+          },
+          {
+            "teammateSlug": "orianna",
+            "teammateName": "Orianna",
+            "teammateLane": "mid",
+            "winRate": 49.46,
+            "delta1": -0.51,
+            "delta2": 0.39,
+            "pickRate": 2.2,
+            "games": 2754
+          },
+          {
+            "teammateSlug": "hwei",
+            "teammateName": "Hwei",
+            "teammateLane": "mid",
+            "winRate": 49.46,
+            "delta1": -1.46,
+            "delta2": -1.51,
+            "pickRate": 2.05,
+            "games": 2570
+          },
+          {
+            "teammateSlug": "velkoz",
+            "teammateName": "Vel'Koz",
+            "teammateLane": "mid",
+            "winRate": 49.51,
+            "delta1": -1.82,
+            "delta2": -2.28,
+            "pickRate": 0.57,
+            "games": 719
+          },
+          {
+            "teammateSlug": "galio",
+            "teammateName": "Galio",
+            "teammateLane": "mid",
+            "winRate": 49.56,
+            "delta1": -0.69,
+            "delta2": -0.08,
+            "pickRate": 1.37,
+            "games": 1719
+          },
+          {
+            "teammateSlug": "akshan",
+            "teammateName": "Akshan",
+            "teammateLane": "mid",
+            "winRate": 49.62,
+            "delta1": -1.36,
+            "delta2": -1.47,
+            "pickRate": 1.57,
+            "games": 1973
+          },
+          {
+            "teammateSlug": "aurora",
+            "teammateName": "Aurora",
+            "teammateLane": "mid",
+            "winRate": 49.85,
+            "delta1": -0.8,
+            "delta2": -0.58,
+            "pickRate": 2.08,
+            "games": 2614
+          }
+        ]
+      },
+      {
+        "teammateLane": "bottom",
+        "rows": [
+          {
+            "teammateSlug": "corki",
+            "teammateName": "Corki",
+            "teammateLane": "bottom",
+            "winRate": 48.63,
+            "delta1": -1.7,
+            "delta2": -1.16,
+            "pickRate": 1.08,
+            "games": 1349
+          },
+          {
+            "teammateSlug": "aphelios",
+            "teammateName": "Aphelios",
+            "teammateLane": "bottom",
+            "winRate": 48.78,
+            "delta1": -1.82,
+            "delta2": -1.54,
+            "pickRate": 1.66,
+            "games": 2083
+          },
+          {
+            "teammateSlug": "twitch",
+            "teammateName": "Twitch",
+            "teammateLane": "bottom",
+            "winRate": 48.88,
+            "delta1": -2.36,
+            "delta2": -2.72,
+            "pickRate": 1.56,
+            "games": 1956
+          },
+          {
+            "teammateSlug": "vayne",
+            "teammateName": "Vayne",
+            "teammateLane": "bottom",
+            "winRate": 49.23,
+            "delta1": -1.66,
+            "delta2": -1.68,
+            "pickRate": 2.84,
+            "games": 3567
+          },
+          {
+            "teammateSlug": "sivir",
+            "teammateName": "Sivir",
+            "teammateLane": "bottom",
+            "winRate": 49.25,
+            "delta1": -1.52,
+            "delta2": -1.42,
+            "pickRate": 2.55,
+            "games": 3198
+          },
+          {
+            "teammateSlug": "samira",
+            "teammateName": "Samira",
+            "teammateLane": "bottom",
+            "winRate": 49.33,
+            "delta1": -2.04,
+            "delta2": -2.53,
+            "pickRate": 1.01,
+            "games": 1269
+          },
+          {
+            "teammateSlug": "kaisa",
+            "teammateName": "Kai'Sa",
+            "teammateLane": "bottom",
+            "winRate": 49.51,
+            "delta1": -0.35,
+            "delta2": 0.66,
+            "pickRate": 6.43,
+            "games": 8063
+          },
+          {
+            "teammateSlug": "varus",
+            "teammateName": "Varus",
+            "teammateLane": "bottom",
+            "winRate": 49.78,
+            "delta1": -0.14,
+            "delta2": 0.8,
+            "pickRate": 2.03,
+            "games": 2547
+          },
+          {
+            "teammateSlug": "yunara",
+            "teammateName": "Yunara",
+            "teammateLane": "bottom",
+            "winRate": 50.07,
+            "delta1": 0.21,
+            "delta2": 1.23,
+            "pickRate": 2.42,
+            "games": 3034
+          },
+          {
+            "teammateSlug": "draven",
+            "teammateName": "Draven",
+            "teammateLane": "bottom",
+            "winRate": 50.16,
+            "delta1": -0.5,
+            "delta2": -0.29,
+            "pickRate": 1.49,
+            "games": 1868
+          },
+          {
+            "teammateSlug": "zeri",
+            "teammateName": "Zeri",
+            "teammateLane": "bottom",
+            "winRate": 50.17,
+            "delta1": 0.54,
+            "delta2": 1.78,
+            "pickRate": 1.18,
+            "games": 1481
+          },
+          {
+            "teammateSlug": "lucian",
+            "teammateName": "Lucian",
+            "teammateLane": "bottom",
+            "winRate": 50.26,
+            "delta1": -0.66,
+            "delta2": -0.71,
+            "pickRate": 2.26,
+            "games": 2837
+          }
+        ]
+      }
+    ],
+    "delta_synergy": [
+      {
+        "teammateLane": "top",
+        "rows": [
+          {
+            "teammateSlug": "poppy",
+            "teammateName": "Poppy",
+            "teammateLane": "top",
+            "winRate": 54.38,
+            "delta1": 2.99,
+            "delta2": 2.47,
+            "pickRate": 0.62,
+            "games": 776
+          },
+          {
+            "teammateSlug": "sylas",
+            "teammateName": "Sylas",
+            "teammateLane": "top",
+            "winRate": 53.63,
+            "delta1": 2.58,
+            "delta2": 2.4,
+            "pickRate": 0.55,
+            "games": 688
+          },
+          {
+            "teammateSlug": "quinn",
+            "teammateName": "Quinn",
+            "teammateLane": "top",
+            "winRate": 53.5,
+            "delta1": 2.42,
+            "delta2": 2.21,
+            "pickRate": 0.5,
+            "games": 628
+          },
+          {
+            "teammateSlug": "gangplank",
+            "teammateName": "Gangplank",
+            "teammateLane": "top",
+            "winRate": 53.67,
+            "delta1": 2.24,
+            "delta2": 1.67,
+            "pickRate": 2.51,
+            "games": 3149
+          },
+          {
+            "teammateSlug": "camille",
+            "teammateName": "Camille",
+            "teammateLane": "top",
+            "winRate": 53.26,
+            "delta1": 2.13,
+            "delta2": 1.87,
+            "pickRate": 1.57,
+            "games": 1964
+          },
+          {
+            "teammateSlug": "kled",
+            "teammateName": "Kled",
+            "teammateLane": "top",
+            "winRate": 53.78,
+            "delta1": 2.13,
+            "delta2": 1.34,
+            "pickRate": 0.8,
+            "games": 1006
+          },
+          {
+            "teammateSlug": "riven",
+            "teammateName": "Riven",
+            "teammateLane": "top",
+            "winRate": 53.05,
+            "delta1": 1.81,
+            "delta2": 1.44,
+            "pickRate": 1.75,
+            "games": 2200
+          },
+          {
+            "teammateSlug": "jayce",
+            "teammateName": "Jayce",
+            "teammateLane": "top",
+            "winRate": 51.97,
+            "delta1": 1.77,
+            "delta2": 2.43,
+            "pickRate": 2.69,
+            "games": 3373
+          },
+          {
+            "teammateSlug": "olaf",
+            "teammateName": "Olaf",
+            "teammateLane": "top",
+            "winRate": 53.99,
+            "delta1": 1.77,
+            "delta2": 0.43,
+            "pickRate": 1.36,
+            "games": 1706
+          },
+          {
+            "teammateSlug": "heimerdinger",
+            "teammateName": "Heimerdinger",
+            "teammateLane": "top",
+            "winRate": 52.64,
+            "delta1": 1.52,
+            "delta2": 1.26,
+            "pickRate": 0.5,
+            "games": 625
+          },
+          {
+            "teammateSlug": "varus",
+            "teammateName": "Varus",
+            "teammateLane": "top",
+            "winRate": 52.29,
+            "delta1": 1.24,
+            "delta2": 1.06,
+            "pickRate": 1.22,
+            "games": 1530
+          },
+          {
+            "teammateSlug": "kayle",
+            "teammateName": "Kayle",
+            "teammateLane": "top",
+            "winRate": 53.41,
+            "delta1": 1.21,
+            "delta2": -0.11,
+            "pickRate": 1.43,
+            "games": 1790
+          }
+        ]
+      },
+      {
+        "teammateLane": "jungle",
+        "rows": [
+          {
+            "teammateSlug": "drmundo",
+            "teammateName": "Dr. Mundo",
+            "teammateLane": "jungle",
+            "winRate": 52.57,
+            "delta1": 2.67,
+            "delta2": 3.63,
+            "pickRate": 0.57,
+            "games": 719
+          },
+          {
+            "teammateSlug": "karthus",
+            "teammateName": "Karthus",
+            "teammateLane": "jungle",
+            "winRate": 53.23,
+            "delta1": 2.54,
+            "delta2": 2.71,
+            "pickRate": 0.85,
+            "games": 1067
+          },
+          {
+            "teammateSlug": "reksai",
+            "teammateName": "Rek'Sai",
+            "teammateLane": "jungle",
+            "winRate": 54.21,
+            "delta1": 2.1,
+            "delta2": 0.87,
+            "pickRate": 1.34,
+            "games": 1675
+          },
+          {
+            "teammateSlug": "pantheon",
+            "teammateName": "Pantheon",
+            "teammateLane": "jungle",
+            "winRate": 52.44,
+            "delta1": 1.88,
+            "delta2": 2.18,
+            "pickRate": 0.95,
+            "games": 1188
+          },
+          {
+            "teammateSlug": "xinzhao",
+            "teammateName": "Xin Zhao",
+            "teammateLane": "jungle",
+            "winRate": 52.78,
+            "delta1": 1.74,
+            "delta2": 1.57,
+            "pickRate": 4.45,
+            "games": 5582
+          },
+          {
+            "teammateSlug": "zyra",
+            "teammateName": "Zyra",
+            "teammateLane": "jungle",
+            "winRate": 53,
+            "delta1": 1.62,
+            "delta2": 1.1,
+            "pickRate": 0.6,
+            "games": 751
+          },
+          {
+            "teammateSlug": "belveth",
+            "teammateName": "Bel'Veth",
+            "teammateLane": "jungle",
+            "winRate": 53.28,
+            "delta1": 1.35,
+            "delta2": 0.28,
+            "pickRate": 0.96,
+            "games": 1205
+          },
+          {
+            "teammateSlug": "leesin",
+            "teammateName": "Lee Sin",
+            "teammateLane": "jungle",
+            "winRate": 52.31,
+            "delta1": 1.3,
+            "delta2": 1.15,
+            "pickRate": 7.02,
+            "games": 8809
+          },
+          {
+            "teammateSlug": "rengar",
+            "teammateName": "Rengar",
+            "teammateLane": "jungle",
+            "winRate": 51.59,
+            "delta1": 1.19,
+            "delta2": 1.65,
+            "pickRate": 2.13,
+            "games": 2669
+          },
+          {
+            "teammateSlug": "evelynn",
+            "teammateName": "Evelynn",
+            "teammateLane": "jungle",
+            "winRate": 52.52,
+            "delta1": 1.19,
+            "delta2": 0.73,
+            "pickRate": 1.19,
+            "games": 1487
+          },
+          {
+            "teammateSlug": "kayn",
+            "teammateName": "Kayn",
+            "teammateLane": "jungle",
+            "winRate": 52.75,
+            "delta1": 1.17,
+            "delta2": 0.46,
+            "pickRate": 3.14,
+            "games": 3941
+          },
+          {
+            "teammateSlug": "graves",
+            "teammateName": "Graves",
+            "teammateLane": "jungle",
+            "winRate": 52.07,
+            "delta1": 1.14,
+            "delta2": 1.07,
+            "pickRate": 5.64,
+            "games": 7068
+          }
+        ]
+      },
+      {
+        "teammateLane": "mid",
+        "rows": [
+          {
+            "teammateSlug": "vex",
+            "teammateName": "Vex",
+            "teammateLane": "mid",
+            "winRate": 54.9,
+            "delta1": 3.07,
+            "delta2": 2.1,
+            "pickRate": 1.32,
+            "games": 1652
+          },
+          {
+            "teammateSlug": "naafiri",
+            "teammateName": "Naafiri",
+            "teammateLane": "mid",
+            "winRate": 55.4,
+            "delta1": 2.74,
+            "delta2": 0.95,
+            "pickRate": 1.51,
+            "games": 1888
+          },
+          {
+            "teammateSlug": "qiyana",
+            "teammateName": "Qiyana",
+            "teammateLane": "mid",
+            "winRate": 53.58,
+            "delta1": 2.22,
+            "delta2": 1.74,
+            "pickRate": 1.38,
+            "games": 1732
+          },
+          {
+            "teammateSlug": "talon",
+            "teammateName": "Talon",
+            "teammateLane": "mid",
+            "winRate": 53.26,
+            "delta1": 2.09,
+            "delta2": 1.79,
+            "pickRate": 1.39,
+            "games": 1746
+          },
+          {
+            "teammateSlug": "vladimir",
+            "teammateName": "Vladimir",
+            "teammateLane": "mid",
+            "winRate": 53.7,
+            "delta1": 1.67,
+            "delta2": 0.52,
+            "pickRate": 2.21,
+            "games": 2773
+          },
+          {
+            "teammateSlug": "sylas",
+            "teammateName": "Sylas",
+            "teammateLane": "mid",
+            "winRate": 52.33,
+            "delta1": 1.63,
+            "delta2": 1.8,
+            "pickRate": 3.32,
+            "games": 4168
+          },
+          {
+            "teammateSlug": "katarina",
+            "teammateName": "Katarina",
+            "teammateLane": "mid",
+            "winRate": 52.74,
+            "delta1": 1.57,
+            "delta2": 1.26,
+            "pickRate": 3.47,
+            "games": 4350
+          },
+          {
+            "teammateSlug": "ekko",
+            "teammateName": "Ekko",
+            "teammateLane": "mid",
+            "winRate": 52.82,
+            "delta1": 1.5,
+            "delta2": 1.04,
+            "pickRate": 1.41,
+            "games": 1774
+          },
+          {
+            "teammateSlug": "cassiopeia",
+            "teammateName": "Cassiopeia",
+            "teammateLane": "mid",
+            "winRate": 52.21,
+            "delta1": 1.43,
+            "delta2": 1.52,
+            "pickRate": 0.74,
+            "games": 927
+          },
+          {
+            "teammateSlug": "ryze",
+            "teammateName": "Ryze",
+            "teammateLane": "mid",
+            "winRate": 51.31,
+            "delta1": 1.35,
+            "delta2": 2.26,
+            "pickRate": 1.82,
+            "games": 2286
+          },
+          {
+            "teammateSlug": "lux",
+            "teammateName": "Lux",
+            "teammateLane": "mid",
+            "winRate": 52.22,
+            "delta1": 0.86,
+            "delta2": 0.37,
+            "pickRate": 1.65,
+            "games": 2070
+          },
+          {
+            "teammateSlug": "ahri",
+            "teammateName": "Ahri",
+            "teammateLane": "mid",
+            "winRate": 52.24,
+            "delta1": 0.77,
+            "delta2": 0.17,
+            "pickRate": 5.45,
+            "games": 6842
+          }
+        ]
+      },
+      {
+        "teammateLane": "bottom",
+        "rows": [
+          {
+            "teammateSlug": "karthus",
+            "teammateName": "Karthus",
+            "teammateLane": "bottom",
+            "winRate": 56.43,
+            "delta1": 3.5,
+            "delta2": 1.44,
+            "pickRate": 0.5,
+            "games": 622
+          },
+          {
+            "teammateSlug": "veigar",
+            "teammateName": "Veigar",
+            "teammateLane": "bottom",
+            "winRate": 55.74,
+            "delta1": 3.42,
+            "delta2": 1.97,
+            "pickRate": 0.52,
+            "games": 653
+          },
+          {
+            "teammateSlug": "ziggs",
+            "teammateName": "Ziggs",
+            "teammateLane": "bottom",
+            "winRate": 55.47,
+            "delta1": 3.2,
+            "delta2": 1.81,
+            "pickRate": 1.24,
+            "games": 1554
+          },
+          {
+            "teammateSlug": "swain",
+            "teammateName": "Swain",
+            "teammateLane": "bottom",
+            "winRate": 55.39,
+            "delta1": 3.15,
+            "delta2": 1.79,
+            "pickRate": 0.66,
+            "games": 825
+          },
+          {
+            "teammateSlug": "senna",
+            "teammateName": "Senna",
+            "teammateLane": "bottom",
+            "winRate": 52.4,
+            "delta1": 1.17,
+            "delta2": 0.81,
+            "pickRate": 1.83,
+            "games": 2292
+          },
+          {
+            "teammateSlug": "jhin",
+            "teammateName": "Jhin",
+            "teammateLane": "bottom",
+            "winRate": 51.44,
+            "delta1": 0.69,
+            "delta2": 0.82,
+            "pickRate": 11.34,
+            "games": 14218
+          },
+          {
+            "teammateSlug": "ezreal",
+            "teammateName": "Ezreal",
+            "teammateLane": "bottom",
+            "winRate": 50.37,
+            "delta1": 0.63,
+            "delta2": 1.77,
+            "pickRate": 14.63,
+            "games": 18352
+          },
+          {
+            "teammateSlug": "smolder",
+            "teammateName": "Smolder",
+            "teammateLane": "bottom",
+            "winRate": 53.46,
+            "delta1": 0.59,
+            "delta2": -1.39,
+            "pickRate": 9.37,
+            "games": 11749
+          },
+          {
+            "teammateSlug": "zeri",
+            "teammateName": "Zeri",
+            "teammateLane": "bottom",
+            "winRate": 50.17,
+            "delta1": 0.54,
+            "delta2": 1.78,
+            "pickRate": 1.18,
+            "games": 1481
+          },
+          {
+            "teammateSlug": "yunara",
+            "teammateName": "Yunara",
+            "teammateLane": "bottom",
+            "winRate": 50.07,
+            "delta1": 0.21,
+            "delta2": 1.23,
+            "pickRate": 2.42,
+            "games": 3034
+          },
+          {
+            "teammateSlug": "xayah",
+            "teammateName": "Xayah",
+            "teammateLane": "bottom",
+            "winRate": 51.61,
+            "delta1": 0.21,
+            "delta2": -0.32,
+            "pickRate": 1.49,
+            "games": 1868
+          },
+          {
+            "teammateSlug": "ashe",
+            "teammateName": "Ashe",
+            "teammateLane": "bottom",
+            "winRate": 52.27,
+            "delta1": 0.15,
+            "delta2": -1.1,
+            "pickRate": 5.68,
+            "games": 7127
+          }
+        ]
+      }
+    ],
+    "delta_synergy_normalised": [
+      {
+        "teammateLane": "top",
+        "rows": [
+          {
+            "teammateSlug": "poppy",
+            "teammateName": "Poppy",
+            "teammateLane": "top",
+            "winRate": 54.38,
+            "delta1": 2.99,
+            "delta2": 2.47,
+            "pickRate": 0.62,
+            "games": 776
+          },
+          {
+            "teammateSlug": "jayce",
+            "teammateName": "Jayce",
+            "teammateLane": "top",
+            "winRate": 51.97,
+            "delta1": 1.77,
+            "delta2": 2.43,
+            "pickRate": 2.69,
+            "games": 3373
+          },
+          {
+            "teammateSlug": "sylas",
+            "teammateName": "Sylas",
+            "teammateLane": "top",
+            "winRate": 53.63,
+            "delta1": 2.58,
+            "delta2": 2.4,
+            "pickRate": 0.55,
+            "games": 688
+          },
+          {
+            "teammateSlug": "quinn",
+            "teammateName": "Quinn",
+            "teammateLane": "top",
+            "winRate": 53.5,
+            "delta1": 2.42,
+            "delta2": 2.21,
+            "pickRate": 0.5,
+            "games": 628
+          },
+          {
+            "teammateSlug": "camille",
+            "teammateName": "Camille",
+            "teammateLane": "top",
+            "winRate": 53.26,
+            "delta1": 2.13,
+            "delta2": 1.87,
+            "pickRate": 1.57,
+            "games": 1964
+          },
+          {
+            "teammateSlug": "gangplank",
+            "teammateName": "Gangplank",
+            "teammateLane": "top",
+            "winRate": 53.67,
+            "delta1": 2.24,
+            "delta2": 1.67,
+            "pickRate": 2.51,
+            "games": 3149
+          },
+          {
+            "teammateSlug": "riven",
+            "teammateName": "Riven",
+            "teammateLane": "top",
+            "winRate": 53.05,
+            "delta1": 1.81,
+            "delta2": 1.44,
+            "pickRate": 1.75,
+            "games": 2200
+          },
+          {
+            "teammateSlug": "kled",
+            "teammateName": "Kled",
+            "teammateLane": "top",
+            "winRate": 53.78,
+            "delta1": 2.13,
+            "delta2": 1.34,
+            "pickRate": 0.8,
+            "games": 1006
+          },
+          {
+            "teammateSlug": "heimerdinger",
+            "teammateName": "Heimerdinger",
+            "teammateLane": "top",
+            "winRate": 52.64,
+            "delta1": 1.52,
+            "delta2": 1.26,
+            "pickRate": 0.5,
+            "games": 625
+          },
+          {
+            "teammateSlug": "ambessa",
+            "teammateName": "Ambessa",
+            "teammateLane": "top",
+            "winRate": 48.73,
+            "delta1": -0.5,
+            "delta2": 1.14,
+            "pickRate": 1.63,
+            "games": 2046
+          },
+          {
+            "teammateSlug": "varus",
+            "teammateName": "Varus",
+            "teammateLane": "top",
+            "winRate": 52.29,
+            "delta1": 1.24,
+            "delta2": 1.06,
+            "pickRate": 1.22,
+            "games": 1530
+          },
+          {
+            "teammateSlug": "renekton",
+            "teammateName": "Renekton",
+            "teammateLane": "top",
+            "winRate": 51.31,
+            "delta1": 0.66,
+            "delta2": 0.87,
+            "pickRate": 2.83,
+            "games": 3551
+          }
+        ]
+      },
+      {
+        "teammateLane": "jungle",
+        "rows": [
+          {
+            "teammateSlug": "drmundo",
+            "teammateName": "Dr. Mundo",
+            "teammateLane": "jungle",
+            "winRate": 52.57,
+            "delta1": 2.67,
+            "delta2": 3.63,
+            "pickRate": 0.57,
+            "games": 719
+          },
+          {
+            "teammateSlug": "karthus",
+            "teammateName": "Karthus",
+            "teammateLane": "jungle",
+            "winRate": 53.23,
+            "delta1": 2.54,
+            "delta2": 2.71,
+            "pickRate": 0.85,
+            "games": 1067
+          },
+          {
+            "teammateSlug": "pantheon",
+            "teammateName": "Pantheon",
+            "teammateLane": "jungle",
+            "winRate": 52.44,
+            "delta1": 1.88,
+            "delta2": 2.18,
+            "pickRate": 0.95,
+            "games": 1188
+          },
+          {
+            "teammateSlug": "rengar",
+            "teammateName": "Rengar",
+            "teammateLane": "jungle",
+            "winRate": 51.59,
+            "delta1": 1.19,
+            "delta2": 1.65,
+            "pickRate": 2.13,
+            "games": 2669
+          },
+          {
+            "teammateSlug": "xinzhao",
+            "teammateName": "Xin Zhao",
+            "teammateLane": "jungle",
+            "winRate": 52.78,
+            "delta1": 1.74,
+            "delta2": 1.57,
+            "pickRate": 4.45,
+            "games": 5582
+          },
+          {
+            "teammateSlug": "qiyana",
+            "teammateName": "Qiyana",
+            "teammateLane": "jungle",
+            "winRate": 51.18,
+            "delta1": 0.77,
+            "delta2": 1.24,
+            "pickRate": 0.81,
+            "games": 1018
+          },
+          {
+            "teammateSlug": "leesin",
+            "teammateName": "Lee Sin",
+            "teammateLane": "jungle",
+            "winRate": 52.31,
+            "delta1": 1.3,
+            "delta2": 1.15,
+            "pickRate": 7.02,
+            "games": 8809
+          },
+          {
+            "teammateSlug": "zyra",
+            "teammateName": "Zyra",
+            "teammateLane": "jungle",
+            "winRate": 53,
+            "delta1": 1.62,
+            "delta2": 1.1,
+            "pickRate": 0.6,
+            "games": 751
+          },
+          {
+            "teammateSlug": "graves",
+            "teammateName": "Graves",
+            "teammateLane": "jungle",
+            "winRate": 52.07,
+            "delta1": 1.14,
+            "delta2": 1.07,
+            "pickRate": 5.64,
+            "games": 7068
+          },
+          {
+            "teammateSlug": "khazix",
+            "teammateName": "Kha'Zix",
+            "teammateLane": "jungle",
+            "winRate": 51.49,
+            "delta1": 0.8,
+            "delta2": 0.97,
+            "pickRate": 2.87,
+            "games": 3597
+          },
+          {
+            "teammateSlug": "reksai",
+            "teammateName": "Rek'Sai",
+            "teammateLane": "jungle",
+            "winRate": 54.21,
+            "delta1": 2.1,
+            "delta2": 0.87,
+            "pickRate": 1.34,
+            "games": 1675
+          },
+          {
+            "teammateSlug": "ambessa",
+            "teammateName": "Ambessa",
+            "teammateLane": "jungle",
+            "winRate": 48.67,
+            "delta1": -0.68,
+            "delta2": 0.84,
+            "pickRate": 1.94,
+            "games": 2437
+          }
+        ]
+      },
+      {
+        "teammateLane": "mid",
+        "rows": [
+          {
+            "teammateSlug": "ryze",
+            "teammateName": "Ryze",
+            "teammateLane": "mid",
+            "winRate": 51.31,
+            "delta1": 1.35,
+            "delta2": 2.26,
+            "pickRate": 1.82,
+            "games": 2286
+          },
+          {
+            "teammateSlug": "vex",
+            "teammateName": "Vex",
+            "teammateLane": "mid",
+            "winRate": 54.9,
+            "delta1": 3.07,
+            "delta2": 2.1,
+            "pickRate": 1.32,
+            "games": 1652
+          },
+          {
+            "teammateSlug": "sylas",
+            "teammateName": "Sylas",
+            "teammateLane": "mid",
+            "winRate": 52.33,
+            "delta1": 1.63,
+            "delta2": 1.8,
+            "pickRate": 3.32,
+            "games": 4168
+          },
+          {
+            "teammateSlug": "talon",
+            "teammateName": "Talon",
+            "teammateLane": "mid",
+            "winRate": 53.26,
+            "delta1": 2.09,
+            "delta2": 1.79,
+            "pickRate": 1.39,
+            "games": 1746
+          },
+          {
+            "teammateSlug": "qiyana",
+            "teammateName": "Qiyana",
+            "teammateLane": "mid",
+            "winRate": 53.58,
+            "delta1": 2.22,
+            "delta2": 1.74,
+            "pickRate": 1.38,
+            "games": 1732
+          },
+          {
+            "teammateSlug": "cassiopeia",
+            "teammateName": "Cassiopeia",
+            "teammateLane": "mid",
+            "winRate": 52.21,
+            "delta1": 1.43,
+            "delta2": 1.52,
+            "pickRate": 0.74,
+            "games": 927
+          },
+          {
+            "teammateSlug": "katarina",
+            "teammateName": "Katarina",
+            "teammateLane": "mid",
+            "winRate": 52.74,
+            "delta1": 1.57,
+            "delta2": 1.26,
+            "pickRate": 3.47,
+            "games": 4350
+          },
+          {
+            "teammateSlug": "ekko",
+            "teammateName": "Ekko",
+            "teammateLane": "mid",
+            "winRate": 52.82,
+            "delta1": 1.5,
+            "delta2": 1.04,
+            "pickRate": 1.41,
+            "games": 1774
+          },
+          {
+            "teammateSlug": "naafiri",
+            "teammateName": "Naafiri",
+            "teammateLane": "mid",
+            "winRate": 55.4,
+            "delta1": 2.74,
+            "delta2": 0.95,
+            "pickRate": 1.51,
+            "games": 1888
+          },
+          {
+            "teammateSlug": "zoe",
+            "teammateName": "Zoe",
+            "teammateLane": "mid",
+            "winRate": 51.26,
+            "delta1": 0.57,
+            "delta2": 0.76,
+            "pickRate": 1.75,
+            "games": 2191
+          },
+          {
+            "teammateSlug": "xinzhao",
+            "teammateName": "Xin Zhao",
+            "teammateLane": "mid",
+            "winRate": 51.72,
+            "delta1": 0.77,
+            "delta2": 0.69,
+            "pickRate": 0.51,
+            "games": 638
+          },
+          {
+            "teammateSlug": "vladimir",
+            "teammateName": "Vladimir",
+            "teammateLane": "mid",
+            "winRate": 53.7,
+            "delta1": 1.67,
+            "delta2": 0.52,
+            "pickRate": 2.21,
+            "games": 2773
+          }
+        ]
+      },
+      {
+        "teammateLane": "bottom",
+        "rows": [
+          {
+            "teammateSlug": "veigar",
+            "teammateName": "Veigar",
+            "teammateLane": "bottom",
+            "winRate": 55.74,
+            "delta1": 3.42,
+            "delta2": 1.97,
+            "pickRate": 0.52,
+            "games": 653
+          },
+          {
+            "teammateSlug": "ziggs",
+            "teammateName": "Ziggs",
+            "teammateLane": "bottom",
+            "winRate": 55.47,
+            "delta1": 3.2,
+            "delta2": 1.81,
+            "pickRate": 1.24,
+            "games": 1554
+          },
+          {
+            "teammateSlug": "swain",
+            "teammateName": "Swain",
+            "teammateLane": "bottom",
+            "winRate": 55.39,
+            "delta1": 3.15,
+            "delta2": 1.79,
+            "pickRate": 0.66,
+            "games": 825
+          },
+          {
+            "teammateSlug": "zeri",
+            "teammateName": "Zeri",
+            "teammateLane": "bottom",
+            "winRate": 50.17,
+            "delta1": 0.54,
+            "delta2": 1.78,
+            "pickRate": 1.18,
+            "games": 1481
+          },
+          {
+            "teammateSlug": "ezreal",
+            "teammateName": "Ezreal",
+            "teammateLane": "bottom",
+            "winRate": 50.37,
+            "delta1": 0.63,
+            "delta2": 1.77,
+            "pickRate": 14.63,
+            "games": 18352
+          },
+          {
+            "teammateSlug": "karthus",
+            "teammateName": "Karthus",
+            "teammateLane": "bottom",
+            "winRate": 56.43,
+            "delta1": 3.5,
+            "delta2": 1.44,
+            "pickRate": 0.5,
+            "games": 622
+          },
+          {
+            "teammateSlug": "yunara",
+            "teammateName": "Yunara",
+            "teammateLane": "bottom",
+            "winRate": 50.07,
+            "delta1": 0.21,
+            "delta2": 1.23,
+            "pickRate": 2.42,
+            "games": 3034
+          },
+          {
+            "teammateSlug": "jhin",
+            "teammateName": "Jhin",
+            "teammateLane": "bottom",
+            "winRate": 51.44,
+            "delta1": 0.69,
+            "delta2": 0.82,
+            "pickRate": 11.34,
+            "games": 14218
+          },
+          {
+            "teammateSlug": "senna",
+            "teammateName": "Senna",
+            "teammateLane": "bottom",
+            "winRate": 52.4,
+            "delta1": 1.17,
+            "delta2": 0.81,
+            "pickRate": 1.83,
+            "games": 2292
+          },
+          {
+            "teammateSlug": "varus",
+            "teammateName": "Varus",
+            "teammateLane": "bottom",
+            "winRate": 49.78,
+            "delta1": -0.14,
+            "delta2": 0.8,
+            "pickRate": 2.03,
+            "games": 2547
+          },
+          {
+            "teammateSlug": "kaisa",
+            "teammateName": "Kai'Sa",
+            "teammateLane": "bottom",
+            "winRate": 49.51,
+            "delta1": -0.35,
+            "delta2": 0.66,
+            "pickRate": 6.43,
+            "games": 8063
+          },
+          {
+            "teammateSlug": "caitlyn",
+            "teammateName": "Caitlyn",
+            "teammateLane": "bottom",
+            "winRate": 50.54,
+            "delta1": -0.12,
+            "delta2": 0.1,
+            "pickRate": 10.37,
+            "games": 13001
+          }
+        ]
+      }
+    ]
+  }
+}
